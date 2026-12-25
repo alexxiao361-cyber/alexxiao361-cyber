@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Alex
 
-<!--
-**alexxiao361-cyber/alexxiao361-cyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Molecular Bioengineering student at Imperial College London, interested in synthetic biology, accessible testing devices and AI-assisted prototyping.
 
-Here are some ideas to get you started:
+## BioSentry
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I helped develop BioSentry, a cell-free biosensor concept for aquaculture water testing, and used AI-assisted coding to create an interactive 3D demonstration.
+
+My contribution focused on the device workflow, design iteration and usability: loading samples and reference solution, operating the touchscreen, and independently removing the waste tank. The browser demo lets people explore those interactions and simulated results before physical prototyping.
+
+[Explore BioSentry](https://github.com/alexxiao361-cyber/biosentry)
+
+The proposed assay and hardware still require experimental validation.
